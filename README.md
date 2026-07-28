@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Usha 👋
 
-<!--
-**mycoders/mycoders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Web Developer with 11+ years of experience.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Laravel
+- CodeIgniter
+- PHP
+- WordPress
+- Shopify
+- React
+- CodeIgniter
+- MySQL
+- REST API
+
+## Services
+
+✔ Corporate Websites
+✔ CRM Development
+✔ Marketplace Websites
+✔ API Integrations
+✔ Shopify Stores
+✔ WordPress Development
+
+Website:
+https://mycoders.in
