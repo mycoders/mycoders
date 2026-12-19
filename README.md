@@ -20,9 +20,11 @@ I work across the full development lifecycle—from planning and architecture to
 **Platforms:** WordPress, Shopify  
 **Tools:** Git, GitHub, Tailwind CSS
 
-## Featured Project
+## Selected Work
 
-[**DTMycoders**](https://github.com/mycoders/DTMycoders) — A full-stack Next.js and TypeScript project with a PHP backend and Sanity-powered content.
+- [**Laravel + React Task Manager**](https://github.com/mycoders/laravel-react-task-manager) — Laravel JSON API with a React + TypeScript frontend, SQLite persistence, task filtering, and CRUD.
+- [**PHP Products API**](https://github.com/mycoders/php-products-api) — Lightweight PHP REST API with SQLite, input validation, and prepared statements.
+- [**DTMycoders**](https://github.com/mycoders/DTMycoders) — Next.js and TypeScript application with Sanity content management.
 
 ## Let's Connect
 
